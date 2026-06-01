@@ -1,0 +1,35 @@
+body{
+    background:rgb(158, 134, 228)
+}
+.calculator{
+    background:gray;
+    width:400px;
+    height:500px;
+    margin:auto;
+    margin-top:100px;
+    border-radius:10px;
+}
+.display{
+    background:white;
+    width:350px;
+    height:50px;
+    margin:auto;
+    margin-top:20px;
+    border-radius:5px;
+    text-align:right;
+    font-size:30px;
+    padding-top:10px;
+    padding-right:10px;
+    padding-bottom: 10px;
+    display:flex;
+
+}
+.buttons{
+    width:350px;
+    height:350px;
+    margin:auto;
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    grid-gap:10px;
+}
